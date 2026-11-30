@@ -1,6 +1,6 @@
 [project]
 name = "prompt-chainmail"
-version = "0.1.1"
+version = "0.2.0"
 description = "Security middleware for AI prompt protection — Python port of prompt-chainmail-ts"
 readme = "README.md"
 license = { file = "LICENSE.md" }
@@ -54,6 +54,12 @@ dev = [
     "pytest-asyncio>=0.25",
     "ruff>=0.12",
     "ty>=0.0.1",
+]
+
+[tool.uv]
+constraint-dependencies = [
+    "certifi>=2026.10.18",
+    "urllib3>=2.8.0",
 ]
 
 [tool.pytest.ini_options]
